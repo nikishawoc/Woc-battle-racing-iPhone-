@@ -1,0 +1,2 @@
+WOC Battle Racing 0.75.1 PWA
+Publicar todos los archivos de esta carpeta en un alojamiento estático HTTPS, sin cambiar las rutas. En Safari abrir el enlace, Compartir > Añadir a pantalla de inicio. Abrir desde el icono y esperar a que termine la preparación sin conexión. Requiere aproximadamente 152 MB de recursos y espacio adicional de caché. iOS puede eliminar datos de sitios. No probado en iPhone.
